@@ -1,1 +1,1 @@
-# YouTube-VideoDigest
+# Prompt-YouTube-VideoDigest
